@@ -104,3 +104,7 @@ Kunjungi live demo di: **[https://mariofahmi.github.io/skillISORPS/](https://mar
 ## 📄 Lisensi & Kontributor
 - **Pengembang**: Mario Fahmi Syahrial, M.Pd. (Program Studi PPKn, FKIP UNIROW Tuban)
 - **Kompatibilitas**: Google Antigravity, Antigravity 2.0, Cursor IDE, Claude Code
+
+---
+
+**Karya: Mario Fahmi Syahrial**
